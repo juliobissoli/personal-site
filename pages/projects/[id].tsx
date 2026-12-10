@@ -58,20 +58,20 @@ const ProjectDetail: NextPage = (props) => {
 
       <main className="md:mx-[5vw]  relative border-x-primary flex-1  min-h-[100vh]">
 
-        <header className="mt-4 md:mt-8  border-b-primary ex-col">
-          <div className="px-4 md:px-8  md:mx-16">
-            <BackButton />
-          </div>
-          <div className="flex">
-
-            <h1 className="p-4 md:px-8  md:mx-16 text-4xl md:text-5xl ">
-              {projectData.title}
-            </h1>
-        
-          </div>
+        <header className="mt-4 md:mt-8  border-b-primary">
+        <div className="w-full mx-auto max-w-[1800px]">
+            <div className="px-4 md:px-8  md:mx-16">
+              <BackButton />
+            </div>
+            <div className="flex">
+              <h1 className="p-4 md:px-8  md:mx-16 text-4xl md:text-5xl ">
+                {projectData.title}
+              </h1>
+            </div>
+        </div>
         </header>
 
-        <section className="w-full h-[70vh] mt-16 md:px-16 p-4 md:px-16   ">
+        <section className="w-full mx-auto max-w-[1800px] h-[70vh] mt-16 md:px-16 p-4 md:px-16   ">
           <div className="px-0 md:px-8 h-full ">
             <BannerAnimate projectId={projectData.imagePath} />
           </div>
@@ -79,7 +79,7 @@ const ProjectDetail: NextPage = (props) => {
 
 
 
-        <div className="p-4 md:p-16 mt-2 pt-16">
+        <div className="w-full mx-auto max-w-[1800px] p-4 md:p-16 mt-2 pt-16">
           <section className="p-0 md:p-8 flex flex-col-reverse md:flex-row sticky md:top-0">
             <aside className="py-4 w-full md:w-3/5 flex flex-col gap-16  z-10 bg-white dark:bg-zinc-950">
               <div className="uppercase text-zinc-500 text-sm border-b-primary">

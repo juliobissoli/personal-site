@@ -75,6 +75,54 @@
     ]
   },
   {
+    "id": "rateia-e",
+    "highlights": true,
+    "priority": 0,
+    "title": "Rateia-e",
+    "subtitle": "Sistema de rateio de custos em condomínios.",
+    "init": "2024-03-01",
+    "end": "2024-10-01",
+    "urlView": "",
+    "urlRepository": "",
+    "year": "2024",
+    "imagePath": "organizae/banner1.png",
+    "images": [
+      "organizae/image-1.png",
+      "organizae/image-2.png",
+      "organizae/image-3.png",
+      "organizae/image-4.png",
+      "organizae/image-5.png",
+      "organizae/image-6.png",
+      "organizae/image-7.png",
+      "organizae/image-8.png",
+      "organizae/image-9.png",
+      "organizae/image-10.png",
+      "organizae/image-11.png",
+      "organizae/image-12.png",
+      "organizae/image-13.png",
+      "organizae/image-14.png",
+      "organizae/image-15.png",
+      "organizae/image-16.png"
+    ],
+    "description": "O Rateia-e é um sistema de rateio de custos em condomínios. Medidores instalados em cada unidade de subfaturamento registram o consumo, e a partir desses dados o sistema distribui os custos de forma proporcional entre os condôminos. Os dashboards permitem acompanhar os gastos e os custos extras de cada condomínio.\n\nO sistema tem dois modos de uso. No modo administrativo é possível gerenciar os clientes da plataforma. No modo do administrador do condomínio, o cliente final acompanha medições, faturas e o rateio das unidades.",
+    "activities": [
+      "UI/UX",
+      "Levantamento de requisitos",
+      "Modelagm",
+      "Desenvolvimento",
+      "DevOps"
+    ],
+    "tools": [
+      "Angular",
+      "Python",
+      "Flask",
+      "PostgreSQL",
+      "Docker",
+      "AWS",
+      "Shadcn/ui"
+    ]
+  },
+  {
     "id": "erp-linhagua",
     "highlights": true,
     "priority": 0,
@@ -308,5 +356,4 @@
       "Figma"
     ]
   }
-
 ]
